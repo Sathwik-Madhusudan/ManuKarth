@@ -1,0 +1,104 @@
+[
+    {
+      "qas": [
+        {
+          "question": "What are the additional RHEL 9 and RHEL 8 requirements?",
+          "id": 2,
+          "answers": [
+            {
+              "answer_id": 3,
+              "document_id": 2,
+              "question_id": 2,
+              "text": "Additional RHEL 9 and RHEL 8 requirements\nThe following information pertains to RHEL 9 and RHEL 8 support:\n•\nRHEL 9 compute nodes include Linux kernel 5.14, which provides support for the Intel 64-bit (x86-64-v2) and AMD\narchitectures. For more information, see the following:\nhttps://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/9.0_release_notes/\nindex\n•\nBefore you install RHEL 8 on any node, check the following website, and make sure that the cluster includes only\nsupported hardware:\nhttps://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/\nconsiderations_in_adopting_rhel_8/hardware-enablement_considerations-in-adopting-rhel-8\n•\nIf your cluster includes a high availability admin node, also note the supported SAS cards at the following website:\nhttps://access.redhat.com/solutions/4444321",
+              "answer_start": 1127,
+              "answer_end": 1978,
+              "answer_category": null
+            }
+          ],
+          "is_impossible": false
+        },
+        {
+          "question": "What are the HPE performance cluster manager requirements?\n",
+          "id": 3,
+          "answers": [
+            {
+              "answer_id": 4,
+              "document_id": 2,
+              "question_id": 3,
+              "text": "The HPE Performance Cluster Manager requires you to observe the following requirements:\n•\nMake sure that the physical admin node or nodes you want to include in the cluster are approved for use with the HPE\nPerformance Cluster Manager. For more information, contact your sales representative.\n•\nThe cluster manager requires that the physical quorum high availability (HA) nodes and the physical system admin\ncontroller high availability (SAC HA) nodes be available to the cluster manager software for exclusive cluster manager\nuse. Do not attempt to use these nodes for storage servers or for any other purpose.\n•\nQuorum HA admin nodes use a Gluster file system. Hewlett Packard Enterprise does not test or plan for additional\nloads on these Gluster servers. Overloading a Gluster server can result in a slower file system. A slower file system can\naffect compute nodes, monitoring, and troubleshooting, all of which expect quick responses to file system access. In\nextreme situations, an overloaded Gluster file system can cause failovers. Cluster manager use cases include system\nmanagement and programming environment deployments.\n•\nThe cluster manager supports RHEL 8.8, SLES 15 SP5, and Rocky Linux 8.8 on quorum HA admin nodes",
+              "answer_start": 2008,
+              "answer_end": 3240,
+              "answer_category": null
+            }
+          ],
+          "is_impossible": false
+        },
+        {
+          "question": "Give a list of HPE performance cluster manager documentation",
+          "id": 4,
+          "answers": [
+            {
+              "answer_id": 5,
+              "document_id": 2,
+              "question_id": 4,
+              "text": "Cluster manager documentation\nThe following list shows the HPE Performance Cluster Manager documentation:\n•\nThe HPE Performance Cluster Manager release notes contain feature information, platform requirements, and other\nrelease-specific guidance.\nTo access the release notes and other product information online, complete the following steps:\n1. Navigate to the following website:\nhttps://www.hpe.com/software/hpcm\n2. Click Additional Resources > HPE Support Center.\n3. In the search bar, enter HPE Performance Cluster Manager.\nThe list of search results on the right-hand side of the display includes a link to the cluster manager release page.\n4. Click the cluster manager release page.\n5. On the release page, click the link to the release notes",
+              "answer_start": 3288,
+              "answer_end": 4036,
+              "answer_category": null
+            }
+          ],
+          "is_impossible": false
+        },
+        {
+          "question": "Which guide explains the power consumption management features included in the cluster manager?",
+          "id": 5,
+          "answers": [
+            {
+              "answer_id": 6,
+              "document_id": 2,
+              "question_id": 5,
+              "text": "HPE Performance Cluster Manager Power Consumption Management Guide",
+              "answer_start": 4980,
+              "answer_end": 5046,
+              "answer_category": null
+            }
+          ],
+          "is_impossible": false
+        },
+        {
+          "question": "Which guide gives an overview of the installation process?",
+          "id": 6,
+          "answers": [
+            {
+              "answer_id": 7,
+              "document_id": 2,
+              "question_id": 6,
+              "text": "HPE Performance Cluster Manager Installation Quick Start",
+              "answer_start": 5433,
+              "answer_end": 5489,
+              "answer_category": null
+            }
+          ],
+          "is_impossible": false
+        },
+        {
+          "question": "What is the general format of the cluster manager commands?",
+          "id": 7,
+          "answers": [
+            {
+              "answer_id": 8,
+              "document_id": 2,
+              "question_id": 7,
+              "text": "cm topic [subtopic ...] action parameters",
+              "answer_start": 6756,
+              "answer_end": 6797,
+              "answer_category": null
+            }
+          ],
+          "is_impossible": false
+        }
+      ],
+      "context": "•\nFor operating system availability information, see the HPE Support Center page for the HPE Performance Cluster\nManager. Click https://support.hpe.com and search for HPCM. Also see the HPE Performance Cluster Manager\nrelease notes.\n•\nIn cluster manager documentation, you can assume that feature descriptions for RHEL platforms also pertain to Rocky\nLinux platforms, TOSS platforms, and Ubuntu platforms unless otherwise noted.\n•\nHPE supports Infiniband networks on RHEL, Rocky Linux, SLES, TOSS, and Ubuntu platforms. HPE does not support\nthe HPE Slingshot interconnect on Ubuntu platforms. For more information, see the cluster manager release notes and\nthe data fabric documentation.\n•\nCluster manager operating system support for hardware platforms depends on support for the hardware in the\noperating system. For example, HPE does not support Ubuntu 22.04.X on Gen11 platforms. For more information, see\nthe following:\nhttps://techlibrary.hpe.com/us/en/enterprise/servers/supportmatrix/).\n•\nWithin one cluster, compute nodes can be of a single architecture type or can be a mix of x86_64 and Arm (AArch64)\narchitectures.\nAdditional RHEL 9 and RHEL 8 requirements\nThe following information pertains to RHEL 9 and RHEL 8 support:\n•\nRHEL 9 compute nodes include Linux kernel 5.14, which provides support for the Intel 64-bit (x86-64-v2) and AMD\narchitectures. For more information, see the following:\nhttps://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/9.0_release_notes/\nindex\n•\nBefore you install RHEL 8 on any node, check the following website, and make sure that the cluster includes only\nsupported hardware:\nhttps://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/\nconsiderations_in_adopting_rhel_8/hardware-enablement_considerations-in-adopting-rhel-8\n•\nIf your cluster includes a high availability admin node, also note the supported SAS cards at the following website:\nhttps://access.redhat.com/solutions/4444321\nCluster manager requirements\nThe HPE Performance Cluster Manager requires you to observe the following requirements:\n•\nMake sure that the physical admin node or nodes you want to include in the cluster are approved for use with the HPE\nPerformance Cluster Manager. For more information, contact your sales representative.\n•\nThe cluster manager requires that the physical quorum high availability (HA) nodes and the physical system admin\ncontroller high availability (SAC HA) nodes be available to the cluster manager software for exclusive cluster manager\nuse. Do not attempt to use these nodes for storage servers or for any other purpose.\n•\nQuorum HA admin nodes use a Gluster file system. Hewlett Packard Enterprise does not test or plan for additional\nloads on these Gluster servers. Overloading a Gluster server can result in a slower file system. A slower file system can\naffect compute nodes, monitoring, and troubleshooting, all of which expect quick responses to file system access. In\nextreme situations, an overloaded Gluster file system can cause failovers. Cluster manager use cases include system\nmanagement and programming environment deployments.\n•\nThe cluster manager supports RHEL 8.8, SLES 15 SP5, and Rocky Linux 8.8 on quorum HA admin nodes.\nInstalling HPE Performance Cluster Manager\n14\nCluster manager documentation\nThe following list shows the HPE Performance Cluster Manager documentation:\n•\nThe HPE Performance Cluster Manager release notes contain feature information, platform requirements, and other\nrelease-specific guidance.\nTo access the release notes and other product information online, complete the following steps:\n1. Navigate to the following website:\nhttps://www.hpe.com/software/hpcm\n2. Click Additional Resources > HPE Support Center.\n3. In the search bar, enter HPE Performance Cluster Manager.\nThe list of search results on the right-hand side of the display includes a link to the cluster manager release page.\n4. Click the cluster manager release page.\n5. On the release page, click the link to the release notes.\nTo access this information on the product media, navigate to the release notes text file in the following directory:\n/docs\nHewlett Packard Enterprise strongly recommends that you read the release notes, particularly the Known Issues and\nWorkarounds section.\n•\nThe following guide presents an overview of the cluster manager and explains how to attach a factory-installed cluster\nto your site network:\nHPE Performance Cluster Manager Getting Started Guide\n•\nThe bare-metal installation documentation is specific to each platform. These guides are as follows:\n◦\nHPE Performance Cluster Manager Installation Guide for Clusters With ICE Leader Nodes\n◦\nHPE Performance Cluster Manager Installation Guide for Clusters With Scalable Unit (SU) Leader Nodes\n◦\nHPE Performance Cluster Manager Installation Guide for Clusters Without Leader Nodes\n•\nThe following guide explains the power consumption management features included in the cluster manager:\nHPE Performance Cluster Manager Power Consumption Management Guide\n•\nThe following guide includes procedures and information about system-wide administration features:\nHPE Performance Cluster Manager Administration Guide\n•\nThe following guide includes procedures and information about system monitoring features:\nHPE Performance Cluster Manager System Monitoring Guide\n•\nThe following quick-start guide presents an overview of the installation process:\nHPE Performance Cluster Manager Installation Quick Start\n•\nThe following command reference shows the cluster manager commands and compares them with the commands\nused in the SGI Management Suite and in the HPE Insight Cluster Manager Utility:\nHPE Performance Cluster Manager Command Reference\n•\nThe following guide explains how to upgrade a cluster from an HPE Performance Cluster Manager 1.X release:\nHPE Performance Cluster Manager Upgrade Guide\nInstalling HPE Performance Cluster Manager\n15\nAfter installation, the documentation resides on the system in the following directories:\n•\nRelease notes and user guides: /opt/clmgr/doc\n•\nManpages: /opt/clmgr/man\nNOTE: The cluster manager documentation includes examples where appropriate. Make sure to substitute information\nthat pertains to your cluster when following the examples.\nReferences to operating system releases often include an X to represent parts of release identification information or\nservice pack numbers. When following examples, replace the X shown in commands with the appropriate release-specific\nidentification information or service pack information.\nUsing the cm commands\nThe following topics explain how to use the cluster manager cm commands.\nFormatting cm commands and using tab completion\nMany cluster manager commands are of the following form:\ncm topic [subtopic ...] action parameters\nThe cm commands support tab completion for each topic, each subtopic, each action, and many parameters.\nThe cm commands implement tab completion for the -i image and the --image image parameters by comparing\ncommand input against the image names stored in the HPE Performance Cluster Manager database.\nLikewise, the cm commands implement tab completion for the -n nodes and the --nodes nodes parameters by\ncomparing command input against the node names stored in the HPE Performance Cluster Manager database.\nUsing wildcard characters\nYou can use wildcard characters in the cluster manager cm commands. If you use wildcards in the cm commands, enclose\nyour specification in apostrophes (' '). The following table shows the most commonly used wildcard characters.\nWildcard\nEffect\n*\nMatches one or more characters.\nFor example, the following specifies all nodes in rack 1, chassis 1, tray 1 on an HPE Apollo 9000 cluster:\n'r1c1t1n*'\n?\nMatches exactly one character.\nFor example, the following specifies all nodes in rack 1 that have a single-character chassis:\n•\nOn an HPE Apollo 9000 cluster: 'r1c?t*n*'\n•\nOn an HPE SGI 8600 cluster: 'r1i?n*'\n[ ]\nMatches any of the range of characters specified within brackets.\nFor example, the following specifies racks 11, 12, 13, and 14: 'rack1[1-4]'\nInstalling HPE Performance Cluster Manager\n16\nThe cluster manager includes the --confirm parameter, which evaluates and then displays a hostname regular\nexpression before it runs the command. These actions let you decide whether to run the command or to halt the command\nso you can rewrite the command. For example:\n# cm node show -n x3000*\nx3000c0s33b1n0\nx3000c0s33b2n0\nx3000c0s33b3n0\nx3000c0s33b4n0\n# cm node show -n x3000* --confirm\nThis command will include the following node(s): x3000c0s33b[1-4]n0\ncontinue [y|n]: y\nx3000c0s33b1n0\nx3000c0s33b2n0\nx3000c0s33b3n0\nx3000c0s33b4n0\nThe --exclude parameter lets you specify nodes to be omitted from an operation. This parameter prevents the\ncommand from running on specified nodes. When specified, the command applies the exclusion after processing all\ninclusions. For example:\n# cm node show -n x3000*\nx3000c0s33b1n0\nx3000c0s33b2n0\nx3000c0s33b3n0\nx3000c0s33b4n0\n# cm node show -n x3000* --exclude *b2*\nx3000c0s33b1n0\nx3000c0s33b3n0\nx3000c0s33b4n0\nUsing of the @ symbol to specify custom groups\nIf you configure custom groups of nodes, you can operate on these custom node groups in a collective way with a single\ncommand. To specify a custom group on a command line, specify @custom_group_name in place of the node argument.\nFor example, the following command installs package zlib_devel on the SLES compute nodes in a custom group\nnamed comp:\n# cm node zypper -n @comp install zlib_devel\nExample node specifications\nMany cm commands accept a -n node parameter. Generally, for node, you can specify one or more node hostnames.\nThe following table shows example node specifications.\nSpecification\nNodes affected\nadmin\nThe admin node\nn0\nn0\nTable Continued\nInstalling HPE Performance Cluster Manager\n17\nSpecification\nNodes affected\nn0,n34\nn0 and n34\nnode?\nAll nodes that have node as the first four characters in the node name\nnode[13]\nnode13\nnode[10-14]\nnode10 through node14\nnode[001-022]\nnode001 through node022\nnode[2-6,20-26,36]\nnode2 through node6, node20 through node26, and node36\n'node52*'\nnode520 through node529\n@gpu-nodes\nAll nodes with graphics processing units (GPUs) that are configured into the custom\ngroup gpu-nodes\nNode identification\nThe cluster manager recognizes distinct node hostnames for each type of cluster that it supports.\nNOTE: The information in this topic shows the compute node names that the cluster manager assigns to nodes by default.\nThis naming scheme identifies components by their location in the cluster. These names are assigned automatically when\nthe compute nodes are configured into the cluster.\nHPE Cray EX node identification\nOn HPE Cray EX supercomputers, the node name is in the following format:\nxCABINETcCHASSISsSLOTbBMCnNODE\nThe variables are as follows:\nInstalling HPE Performance Cluster Manager\n18\n",
+      "document_id": 2
+    }
+]

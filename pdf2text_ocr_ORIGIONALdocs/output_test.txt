@@ -1,0 +1,87 @@
+Variable
+Specification
+CABINET
+A 4-digit cabinet identifier in the range 1 <= CABINET <= 9999. Specific cabinet identifiers are as
+follows:
+•
+HPE Cray EX fluid-cooled compute: x1000 - x2999
+•
+HPE Cray EX air-cooled I/O: x3000 - x4999
+•
+HPE Cray EX air-cooled compute: x5000 - x5999
+•
+HPE Cray EX TDS: x9000
+•
+HPE Cray EX 2500: x8000 - x8999
+Examples: x1004, x3001.
+CHASSIS
+A 1-digit chassis identifier in the range 0 <= CHASSIS <= 7. Examples: c1, c7.
+SLOT
+A 1-digit slot identifier in the range 0 <= SLOT <= 7. Examples: s1, s4.
+BMC
+A 1-digit baseboard management controller (BMC) identifier in the range 0 <= BMC <= 1.
+Examples: b0, b1.
+The cluster manager documentation defines a BMC as a management card, baseboard
+management controller, iLO device, or node controller (nC).
+NODE
+A 1-digit node identifier in the range 0 <= NODE <= 3. Examples: n0, n1.
+The following are node identification examples:
+•
+x9000c1s2b0n0 is a compute node.
+•
+fmn01 and fmn02 are HPE Slingshot interconnect nodes.
+HPE Cray EX switch identification
+The default switch naming conventions are similar to the default node naming conventions. On HPE Cray EX
+supercomputers, the switch names are in the following format:
+xCABINETcCHASSISrSWITCHbBMC
+The variables are as follows:
+Variable
+Specification
+CABINET
+A 4-digit rack identifier in the range 1 <= CABINET <= 9999. Examples: x0046, x0178.
+CHASSIS
+A 1-digit chassis identifier in the range 1 <= CHASSIS <= 4. Examples: c1, c2.
+Table Continued
+Installing HPE Performance Cluster Manager
+19
+Variable
+Specification
+SWITCH
+A 1-digit tray identifier in the range 0 <= SWITCH <= 7. Examples: r5, r7.
+BMC
+A 1-digit switch identifier in the range 0 <= BMC <= 1. Examples: b0, b1.
+For example: x1203c0r5b0 is a hostname for an HPE Cray EX switch controller.
+HPE Apollo 9000 node identification
+On HPE Apollo 9000 clusters, the node name is in one of the following formats:
+rRACKcCHASSIStTRAYnNODE
+The variables are as follows:
+Variable
+Specification
+RACK
+A 3-digit rack identifier in the range 1 <= RACK <= 999. Examples: r46, r178.
+CHASSIS
+A 1-digit chassis identifier in the range 1 <= CHASSIS <= 4. Examples: c1, c2.
+TRAY
+A 1-digit tray identifier in the range 1 <= TRAY <= 8. Examples: t5, t8.
+NODE
+A 1-digit node identifier in the range 1 <= NODE <= 4. Examples: n1, n4.
+For example: r100c3t5n1
+HPE Apollo 9000 switch identification
+The default switch naming conventions are similar to the default node naming conventions. On HPE Apollo 9000 clusters,
+the switch names are in the following format:
+rRACKcCHASSIStTRAYsSWITCH
+The variables are as follows:
+Variable
+Specification
+RACK
+A 3-digit rack identifier in the range 1 <= RACK <= 999. Examples: r46, r178.
+CHASSIS
+A 1-digit chassis identifier in the range 1 <= CHASSIS <= 4. Examples: c1, i2.
+TRAY
+A 1-digit tray identifier in the range 1 <= TRAY <= 8. Examples: t5, t8.
+SWITCH
+A 1-digit switch identifier in the range 1 <= SWITCH <= 4. Examples: s2, s3.
+Cluster manager videos
+The following videos show HPE Performance Cluster Manager functionality:
+Installing HPE Performance Cluster Manager
+20

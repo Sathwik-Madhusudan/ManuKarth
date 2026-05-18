@@ -1,0 +1,40 @@
+[
+        {
+          "qas": [
+            {
+              "question": "What are the specifications of the switch variable which comes under the HPE Cray EX switch identification?",
+              "id": 8,
+              "answers": [
+                {
+                  "answer_id": 9,
+                  "document_id": 3,
+                  "question_id": 8,
+                  "text": "A 1-digit tray identifier in the range 0 ‹= SWITCH ‹= 7. Examples: r5, r7.",
+                  "answer_start": 1550,
+                  "answer_end": 1624,
+                  "answer_category": null
+                }
+              ],
+              "is_impossible": false
+            },
+            {
+              "question": "What are the specifications of rack variable under HPE Apollo 9000 node identification? ",
+              "id": 9,
+              "answers": [
+                {
+                  "answer_id": 10,
+                  "document_id": 3,
+                  "question_id": 9,
+                  "text": "A 3-digit rack identifier in the range 1 ‹= RACK ‹= 999. Examples: r46, r178.",
+                  "answer_start": 2609,
+                  "answer_end": 2686,
+                  "answer_category": null
+                }
+              ],
+              "is_impossible": false
+            }
+          ],
+          "context": "Variable\nSpecification\nCABINET\nA 4-digit cabinet identifier in the range 1 <= CABINET <= 9999. Specific cabinet identifiers are as\nfollows:\n•\nHPE Cray EX fluid-cooled compute: x1000 - x2999\n•\nHPE Cray EX air-cooled I/O: x3000 - x4999\n•\nHPE Cray EX air-cooled compute: x5000 - x5999\n•\nHPE Cray EX TDS: x9000\n•\nHPE Cray EX 2500: x8000 - x8999\nExamples: x1004, x3001.\nCHASSIS\nA 1-digit chassis identifier in the range 0 <= CHASSIS <= 7. Examples: c1, c7.\nSLOT\nA 1-digit slot identifier in the range 0 <= SLOT <= 7. Examples: s1, s4.\nBMC\nA 1-digit baseboard management controller (BMC) identifier in the range 0 <= BMC <= 1.\nExamples: b0, b1.\nThe cluster manager documentation defines a BMC as a management card, baseboard\nmanagement controller, iLO device, or node controller (nC).\nNODE\nA 1-digit node identifier in the range 0 <= NODE <= 3. Examples: n0, n1.\nThe following are node identification examples:\n•\nx9000c1s2b0n0 is a compute node.\n•\nfmn01 and fmn02 are HPE Slingshot interconnect nodes.\nHPE Cray EX switch identification\nThe default switch naming conventions are similar to the default node naming conventions. On HPE Cray EX\nsupercomputers, the switch names are in the following format:\nxCABINETcCHASSISrSWITCHbBMC\nThe variables are as follows:\nVariable\nSpecification\nCABINET\nA 4-digit rack identifier in the range 1 <= CABINET <= 9999. Examples: x0046, x0178.\nCHASSIS\nA 1-digit chassis identifier in the range 1 <= CHASSIS <= 4. Examples: c1, c2.\nTable Continued\nInstalling HPE Performance Cluster Manager\n19\nVariable\nSpecification\nSWITCH\nA 1-digit tray identifier in the range 0 <= SWITCH <= 7. Examples: r5, r7.\nBMC\nA 1-digit switch identifier in the range 0 <= BMC <= 1. Examples: b0, b1.\nFor example: x1203c0r5b0 is a hostname for an HPE Cray EX switch controller.\nHPE Apollo 9000 node identification\nOn HPE Apollo 9000 clusters, the node name is in one of the following formats:\nrRACKcCHASSIStTRAYnNODE\nThe variables are as follows:\nVariable\nSpecification\nRACK\nA 3-digit rack identifier in the range 1 <= RACK <= 999. Examples: r46, r178.\nCHASSIS\nA 1-digit chassis identifier in the range 1 <= CHASSIS <= 4. Examples: c1, c2.\nTRAY\nA 1-digit tray identifier in the range 1 <= TRAY <= 8. Examples: t5, t8.\nNODE\nA 1-digit node identifier in the range 1 <= NODE <= 4. Examples: n1, n4.\nFor example: r100c3t5n1\nHPE Apollo 9000 switch identification\nThe default switch naming conventions are similar to the default node naming conventions. On HPE Apollo 9000 clusters,\nthe switch names are in the following format:\nrRACKcCHASSIStTRAYsSWITCH\nThe variables are as follows:\nVariable\nSpecification\nRACK\nA 3-digit rack identifier in the range 1 <= RACK <= 999. Examples: r46, r178.\nCHASSIS\nA 1-digit chassis identifier in the range 1 <= CHASSIS <= 4. Examples: c1, i2.\nTRAY\nA 1-digit tray identifier in the range 1 <= TRAY <= 8. Examples: t5, t8.\nSWITCH\nA 1-digit switch identifier in the range 1 <= SWITCH <= 4. Examples: s2, s3.\nCluster manager videos\nThe following videos show HPE Performance Cluster Manager functionality:\nInstalling HPE Performance Cluster Manager\n20\n",
+          "document_id": 3
+        }
+]

@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+
+# Model artifacts
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+
+# Logs and temporary files
+*.log
+*.cache
+.DS_Store

@@ -1,0 +1,109 @@
+•
+For operating system availability information, see the HPE Support Center page for the HPE Performance Cluster
+Manager. Click https://support.hpe.com and search for HPCM. Also see the HPE Performance Cluster Manager
+release notes.
+•
+In cluster manager documentation, you can assume that feature descriptions for RHEL platforms also pertain to Rocky
+Linux platforms, TOSS platforms, and Ubuntu platforms unless otherwise noted.
+•
+HPE supports Infiniband networks on RHEL, Rocky Linux, SLES, TOSS, and Ubuntu platforms. HPE does not support
+the HPE Slingshot interconnect on Ubuntu platforms. For more information, see the cluster manager release notes and
+the data fabric documentation.
+•
+Cluster manager operating system support for hardware platforms depends on support for the hardware in the
+operating system. For example, HPE does not support Ubuntu 22.04.X on Gen11 platforms. For more information, see
+the following:
+https://techlibrary.hpe.com/us/en/enterprise/servers/supportmatrix/).
+•
+Within one cluster, compute nodes can be of a single architecture type or can be a mix of x86_64 and Arm (AArch64)
+architectures.
+Additional RHEL 9 and RHEL 8 requirements
+The following information pertains to RHEL 9 and RHEL 8 support:
+•
+RHEL 9 compute nodes include Linux kernel 5.14, which provides support for the Intel 64-bit (x86-64-v2) and AMD
+architectures. For more information, see the following:
+https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/9.0_release_notes/
+index
+•
+Before you install RHEL 8 on any node, check the following website, and make sure that the cluster includes only
+supported hardware:
+https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/
+considerations_in_adopting_rhel_8/hardware-enablement_considerations-in-adopting-rhel-8
+•
+If your cluster includes a high availability admin node, also note the supported SAS cards at the following website:
+https://access.redhat.com/solutions/4444321
+Cluster manager requirements
+The HPE Performance Cluster Manager requires you to observe the following requirements:
+•
+Make sure that the physical admin node or nodes you want to include in the cluster are approved for use with the HPE
+Performance Cluster Manager. For more information, contact your sales representative.
+•
+The cluster manager requires that the physical quorum high availability (HA) nodes and the physical system admin
+controller high availability (SAC HA) nodes be available to the cluster manager software for exclusive cluster manager
+use. Do not attempt to use these nodes for storage servers or for any other purpose.
+•
+Quorum HA admin nodes use a Gluster file system. Hewlett Packard Enterprise does not test or plan for additional
+loads on these Gluster servers. Overloading a Gluster server can result in a slower file system. A slower file system can
+affect compute nodes, monitoring, and troubleshooting, all of which expect quick responses to file system access. In
+extreme situations, an overloaded Gluster file system can cause failovers. Cluster manager use cases include system
+management and programming environment deployments.
+•
+The cluster manager supports RHEL 8.8, SLES 15 SP5, and Rocky Linux 8.8 on quorum HA admin nodes.
+Installing HPE Performance Cluster Manager
+14
+Cluster manager documentation
+The following list shows the HPE Performance Cluster Manager documentation:
+•
+The HPE Performance Cluster Manager release notes contain feature information, platform requirements, and other
+release-specific guidance.
+To access the release notes and other product information online, complete the following steps:
+1. Navigate to the following website:
+https://www.hpe.com/software/hpcm
+2. Click Additional Resources > HPE Support Center.
+3. In the search bar, enter HPE Performance Cluster Manager.
+The list of search results on the right-hand side of the display includes a link to the cluster manager release page.
+4. Click the cluster manager release page.
+5. On the release page, click the link to the release notes.
+To access this information on the product media, navigate to the release notes text file in the following directory:
+/docs
+Hewlett Packard Enterprise strongly recommends that you read the release notes, particularly the Known Issues and
+Workarounds section.
+•
+The following guide presents an overview of the cluster manager and explains how to attach a factory-installed cluster
+to your site network:
+HPE Performance Cluster Manager Getting Started Guide
+•
+The bare-metal installation documentation is specific to each platform. These guides are as follows:
+◦
+HPE Performance Cluster Manager Installation Guide for Clusters With ICE Leader Nodes
+◦
+HPE Performance Cluster Manager Installation Guide for Clusters With Scalable Unit (SU) Leader Nodes
+◦
+HPE Performance Cluster Manager Installation Guide for Clusters Without Leader Nodes
+•
+The following guide explains the power consumption management features included in the cluster manager:
+HPE Performance Cluster Manager Power Consumption Management Guide
+•
+The following guide includes procedures and information about system-wide administration features:
+HPE Performance Cluster Manager Administration Guide
+•
+The following guide includes procedures and information about system monitoring features:
+HPE Performance Cluster Manager System Monitoring Guide
+•
+The following quick-start guide presents an overview of the installation process:
+HPE Performance Cluster Manager Installation Quick Start
+•
+The following command reference shows the cluster manager commands and compares them with the commands
+used in the SGI Management Suite and in the HPE Insight Cluster Manager Utility:
+HPE Performance Cluster Manager Command Reference
+•
+The following guide explains how to upgrade a cluster from an HPE Performance Cluster Manager 1.X release:
+HPE Performance Cluster Manager Upgrade Guide
+Installing HPE Performance Cluster Manager
+15
+
+
+
+
+
+
